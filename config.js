@@ -1,6 +1,6 @@
-// Add Katya's Prodamus payment URL here when it is ready.
-// An empty URL allows previewing the consent dialog, but never starts a payment.
+// Payment and contact links for Katya's intensive.
 window.KATYA_CONFIG = {
-  paymentUrl: "",
+  paymentUrl: "https://payform.ru/5td96qd/",
   questionUrl: "https://t.me/katyanatarova"
 };
+

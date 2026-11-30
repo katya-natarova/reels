@@ -43,14 +43,13 @@
     event.preventDefault();
     if (!allConsentsGiven()) { updateConsentButton(); return; }
     if (!paymentUrl) {
-      paymentStatus.textContent = 'Оплата пока недоступна. Вы можете задать вопрос Кате по кнопке на странице.';
+      paymentStatus.textContent = 'Не удалось открыть страницу оплаты. Пожалуйста, напишите Кате по кнопке на странице.';
       paymentStatus.hidden = false;
       return;
     }
     if (window.Telegram?.WebApp?.initData) window.Telegram.WebApp.openLink(paymentUrl);
     else window.open(paymentUrl, '_blank', 'noopener,noreferrer');
   });
-  if (paymentUrl) document.getElementById('payment-status').textContent = 'Перейдёте на страницу оплаты';
 
 
   const dialog = document.querySelector('.image-dialog');
@@ -114,3 +113,4 @@
     document.head.appendChild(sdk);
   }
 })();
+
